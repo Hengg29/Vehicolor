@@ -8,7 +8,7 @@ const VC = 'https://www.vehicolor-carpaint.com'
 // TODO: reemplazar con los datos reales del distribuidor
 export const SITE = {
   city: 'San Luis Potosí',
-  whatsapp: '528334273968', // 833 427 3968 (número de ejemplo)
+  whatsapp: '524443178427', // 444 317 8427
   whatsappText: 'Hola, quiero cotizar productos Vehicolor.',
   email: 'fer_tachuelita@yahoo.com',
 }

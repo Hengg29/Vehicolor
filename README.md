@@ -99,9 +99,8 @@ Hay ajustes aparte para celular acostado. Pilares y Ficha técnica tienen sus pr
 
 ## Pendiente antes de publicar
 
-1. Poner el número real de WhatsApp en `SITE`. Ahorita está uno de ejemplo (833 427 3968).
-2. Pedir a Vehicolor las MSDS que no están publicadas: primario epóxico, barniz secado rápido, thinner, catalizador, desengrasante y aditivos. Esas tarjetas solo muestran la TDS.
-3. Pedir fotos reales de thinner, catalizador, desengrasante y aditivos para reemplazar la lata genérica.
+1. Pedir a Vehicolor las MSDS que no están publicadas: primario epóxico, barniz secado rápido, thinner, catalizador, desengrasante y aditivos. Esas tarjetas solo muestran la TDS.
+2. Pedir fotos reales de thinner, catalizador, desengrasante y aditivos para reemplazar la lata genérica.
 
 ## Cómo optimizar videos nuevos
 
