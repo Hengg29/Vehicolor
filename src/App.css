@@ -1989,3 +1989,34 @@ html.vico-lock, html.vico-lock body { overflow: hidden; }
 }
 .vico-picker__browse:hover { background: #fff6dc; border-color: #f1d27a; }
 .vico-picker__browse-arrow { margin-left: auto; margin-right: 6px; color: var(--red); }
+
+/* ---- Arreglos de la revisión de diseño (Codex) ---- */
+
+/* Header legible sobre el video desde el primer cuadro */
+.header::before {
+  content: ''; position: absolute; inset: 0 0 -24px; z-index: -1; pointer-events: none;
+  background: linear-gradient(180deg, rgba(10, 10, 11, .7), transparent);
+  transition: opacity var(--ease);
+}
+.header.is-solid::before { opacity: 0; }
+
+/* Menú de celular: si no cabe (celular acostado), se desplaza dentro */
+@media (max-width: 900px) {
+  .nav { max-height: calc(100dvh - var(--header-h)); overflow-y: auto; overscroll-behavior: contain; }
+}
+
+/* Palabra del hero que pinta la pistola (PaintedWord). Blanca al inicio, amarilla al terminar */
+.painted { position: relative; display: inline-block; color: var(--white); }
+.painted.is-done { color: var(--yellow); }
+.painted.is-painting {
+  color: transparent;
+  /* franja del borde (la mueve el JS) · lo ya pintado a su izquierda · blanco debajo */
+  background:
+    var(--coat) var(--coat-x) 0 / var(--coat-w) 100% no-repeat,
+    linear-gradient(var(--yellow), var(--yellow)) 0 0 / max(0px, calc(var(--coat-x) + 1px)) 100% no-repeat,
+    var(--white);
+  -webkit-background-clip: text; background-clip: text;
+}
+.painted__mist, .painted__gun { position: absolute; pointer-events: none; }
+.painted__mist { left: -2em; top: -1.5em; z-index: 1; width: calc(100% + 4.5em); height: calc(100% + 3em); }
+.painted__gun { left: 0; top: 0; z-index: 2; width: 2.7em; height: auto; max-width: none; opacity: 0; will-change: transform, opacity; }

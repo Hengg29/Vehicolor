@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react'
 import Icon from './Icon.jsx'
+import PaintedWord from './PaintedWord.jsx'
 import { useMedia } from '../hooks/useMedia.js'
 import { waLink } from '../data/vehicolor.js'
 
@@ -10,7 +11,7 @@ const VIDEOS = {
   vertical: '/videos/hero-vertical',
 }
 
-export default function Hero({ onReady }) {
+export default function Hero({ onReady, revealed }) {
   const videoRef = useRef(null)
   const vertical = useMedia('(max-width: 768px) and (orientation: portrait)')
   // Con "reducir movimiento" activado en el sistema, el video no se reproduce y se queda el poster
@@ -65,7 +66,7 @@ export default function Hero({ onReady }) {
           Distribuidor autorizado en México
         </p>
         <h1 className="hero__title">
-          Sistema profesional de <span className="text-yellow">repintado</span> automotriz
+          Sistema profesional de <PaintedWord start={revealed}>repintado</PaintedWord> automotriz
         </h1>
         <p className="hero__lead">
           Bases, barnices, primarios y masillas Vehicolor para talleres de hojalatería y pintura,

@@ -130,15 +130,17 @@ function Footer() {
 
 export default function App() {
   const [videoReady, setVideoReady] = useState(false)
+  const [revealed, setRevealed] = useState(false) // la pantalla de carga ya se está yendo
   const onVideoReady = useCallback(() => setVideoReady(true), [])
+  const onSplashLeave = useCallback(() => setRevealed(true), [])
 
   return (
     <>
-      <Splash videoReady={videoReady} />
+      <Splash videoReady={videoReady} onLeave={onSplashLeave} />
       <a className="skip-link" href="#productos">Saltar al catálogo</a>
       <Header />
       <main>
-        <Hero onReady={onVideoReady} />
+        <Hero onReady={onVideoReady} revealed={revealed} />
         <Stats />
         <Products />
         <ColorChart />

@@ -6,7 +6,7 @@ const MIN_SHOW = 500  // evita un parpadeo cuando el video ya está en caché
 const FADE = 450
 
 // Pantalla de carga: se va cuando el video del hero puede reproducirse (o al llegar a MAX_WAIT)
-export default function Splash({ videoReady }) {
+export default function Splash({ videoReady, onLeave }) {
   const [minDone, setMinDone] = useState(false)
   const [timedOut, setTimedOut] = useState(false)
   const [gone, setGone] = useState(false)
@@ -25,9 +25,10 @@ export default function Splash({ videoReady }) {
       return
     }
     document.documentElement.style.overflow = ''
+    onLeave?.()
     const t = setTimeout(() => setGone(true), FADE)
     return () => clearTimeout(t)
-  }, [leaving])
+  }, [leaving, onLeave])
 
   if (gone) return null
 
