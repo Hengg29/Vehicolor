@@ -42,6 +42,7 @@ export const COLOR_MATCH = {
     width: 700,
     height: 450,
   },
+  device: '/img/secciones/espectrofotometro.webp', // foto oficial, recortada y sin logos de terceros
   colors: [
     { name: 'Rojo', hex: '#e2231a' },
     { name: 'Naranja', hex: '#f59a23' },
