@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 
 // Palabra del título que se pinta al cargar la página: entra una pistola, la pasa de blanco
-// a amarillo y se va. Corre una sola vez (cuando `start` es true) y dura ~1.5 s.
+// a amarillo y se va. Corre una sola vez (cuando `start` es true) y dura ~2 s.
 // Las distancias van en `em` del título para que se vea igual en celular y en monitor.
 const GUN = '/img/pistola.webp' // foto del banner oficial de Vehicolor, recortada
 const TIP = { x: 0.0805, y: 0.5453 } // punta de la boquilla dentro de la foto
@@ -9,10 +9,10 @@ const AIM = (165 * Math.PI) / 180 // hacia dónde apunta la boquilla: izquierda 
 const REACH = 1.25 // em de la boquilla a las letras
 
 const HOLD = 300 // ms: deja que se desvanezca la pantalla de carga
-const ENTER = 260 // ms: entra
-const SWEEP = 860 // ms: pinta de lado a lado
-const LEAVE = 300 // ms: se va
-const DRY = 340 // ms: se disipa el rocío y seca el brillo
+const ENTER = 380 // ms: entra
+const SWEEP = 1300 // ms: pinta de lado a lado (más alto = más lento)
+const LEAVE = 440 // ms: se va
+const DRY = 480 // ms: se disipa el rocío y seca el brillo
 const LATE = 800 // ms que espera la foto; si no llega, la palabra queda amarilla y ya
 
 // Franja donde las letras pasan de amarillo a blanco: brillo fresco + borde punteado

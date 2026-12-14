@@ -1512,7 +1512,7 @@ html.vico-lock, html.vico-lock body { overflow: hidden; }
   .cm-screen b { display: none; } /* en celular no se alcanza a leer; el nombre está abajo */
 }
 
-.cm-chips { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-top: 28px; }
+.cm-chips { position: relative; /* encima de la sombra de la foto */ display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-top: 28px; }
 .cm-chip {
   padding: 10px 12px 11px; background: #101012; border: 1px solid var(--cm-line); border-radius: 4px;
   transition: transform .3s var(--cm-ease), border-color .3s, background .3s;
